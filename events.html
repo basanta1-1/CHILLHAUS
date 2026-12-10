@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChillHaus Network — Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="events-extended.css" />
+  <link rel="icon" type="image/png" href="pic/logo.JPG">
+</head>
+<body>
+  <div class="loader" id="loader"><div class="loader-inner"><img src="pic/logo.JPG" class="loader-logo-img"><div class="loader-text">ChillHaus Network</div><div class="loader-bar"></div></div></div>
+  <div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div><div class="grain"></div>
+
+ <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • </span><span>NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • NEXT EVENT 5:55 COMING SOON • STAY TUNED • </span></div></div>
+
+  <header class="header">
+    <a class="logo" href="index.html"><img src="pic/logo.JPG" class="logo-img" alt="ChillHaus Network logo"><span class="logo-text">ChillHaus<span>Network</span></span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-hidden="true">
+      <div class="nav-top"><button class="close-nav" id="closeNav" aria-label="Close menu">×</button></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="events.html" class="active">Events</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </div>
+      <a class="nav-cta" href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+
+  <main class="page">
+    <section class="section">
+  <div class="section-head reveal"><span class="tag">Upcoming</span><h2>Upcoming events</h2><p>Events we are currently preparing and promoting.</p></div>
+  <div class="upcoming-grid">
+    <div class="upcoming-card reveal">
+      <img loading="lazy" decoding="async" src="pic/poster1.jpg" alt="Summer Concert" class="upcoming-poster">
+      <div class="upcoming-content">
+        <h3>Summer Concert</h3>
+        <p class="upcoming-meta">
+          📍 Tokyo, Japan | 📅 July 15, 2026 | 🎵 High-energy Live Show
+        </p>
+        <p>High-energy live show with premium branding and ticketing. Join us for an unforgettable summer experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Featured Events -->
+    <section class="section">
+      <div class="section-head reveal"><span class="tag">Events</span><h2>Featured events</h2><p>Our promoted concerts and past highlights.</p></div>
+      <div class="event-grid">
+        <article class="event-card tall reveal">
+          <img loading="lazy" decoding="async" src="pic/sujan.jpg" alt="Tokyo Kuma Sagar Concert">
+          <div class="content">
+            <h3>SUJAN CHAPAGAIN</h3>
+            <p>Premium concert promo with dramatic visuals and crowd energy.</p>
+            <button class="show-more-btn" data-event="tokyo-kuma">Show More</button>
+          </div>
+        </article>
+      </div>
+    </section>
+   
+
+    <!-- Past Events (2x2 Instagram style, with Show More) -->
+    <section class="section">
+      <div class="section-head reveal"><span class="tag">Past</span><h2>Past events</h2><p>Highlighted concerts we have promoted before.</p></div>
+      <div class="past-grid instagram-style">
+        <div class="past-card reveal">
+          <img loading="lazy" decoding="async" src="pic/IMG_0078.jpg" alt="Past Event 01" class="past-img">
+          <div class="past-content">
+            <h3>KUMA SAGAR AND THE KHWOPA</h3>
+            <p>One of our earlier branded concert promotions.</p>
+            <button class="show-more-btn" data-event="past-01">Show More</button>
+          </div>
+        </div>
+        
+        <div class="past-card reveal">
+          <img loading="lazy" decoding="async" src="pic/IMG_0083.jpg" alt="Past Event 02" class="past-img">
+          <div class="past-content">
+            <h3>KANDARA</h3>
+            <p>A strong crowd event with artist collaboration.</p>
+            <button class="show-more-btn" data-event="past-02">Show More</button>
+          </div>
+        </div>
+
+<div class="past-card reveal">
+          <img loading="lazy" decoding="async" src="pic/sajan.jpg" alt="Past Event 03" class="past-img">
+          <div class="past-content">
+            <h3>SAJJAN RAJ VAIDYA</h3>
+            <p>Another successful event with polished visuals.</p>
+            <button class="show-more-btn" data-event="past-03">Show More</button>
+          </div>
+        </div>
+
+
+        <div class="past-card reveal">
+          <img loading="lazy" decoding="async" src="pic/john.jpg" alt="Past Event 04" class="past-img">
+          <div class="past-content">
+            <h3>JOHN RAI</h3>
+            <p>Another successful event with polished visuals.</p>
+            <button class="show-more-btn" data-event="past-04">Show More</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕ Exit</button>
+      <div class="modal-header">
+        <h2 id="modalTitle">Event Title</h2>
+        <p id="modalDescription">Event description</p>
+      </div>
+      <div class="modal-images">
+        <img loading="lazy" decoding="async" src="" alt="" class="modal-img" id="modalImg1">
+        <img loading="lazy" decoding="async" src="" alt="" class="modal-img" id="modalImg2">
+        <img loading="lazy" decoding="async" src="" alt="" class="modal-img" id="modalImg3">
+        <img loading="lazy" decoding="async" src="" alt="" class="modal-img" id="modalImg4">
+      </div>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+  </div>
+  <footer class="footer">
+    
+    <div class="footer-grid">
+      <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="events.html">Events</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <div><h3>Social</h3><a href="https://www.instagram.com/chillhausnetwork">Instagram</a><a href="https://www.tiktok.com/@chillhausnetwork.6">TikTok</a><a href="https://www.youtube.com/@chillhausnetwork">YouTube</a></div>
+    </div>
+    <p>© 2026 ChillHaus Network · Nepali event promotion in Japan.</p>
+  </footer>
+
+  <div class="nav-backdrop"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
